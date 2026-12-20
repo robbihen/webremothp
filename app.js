@@ -171,9 +171,9 @@
       desc: "Nothing to install on Android. RemotHP pushes scrcpy-server to /data/local/tmp, forwards local TCP ports, and discovers Android 11+ Wireless Debugging via mDNS.",
       checks: [
         "No APK installation on Android",
+        "Turn physical phone screen off while keeping full control on Mac",
         "Android 11+ Wireless Pairing (adb pair) and USB-to-Wi-Fi switch",
-        "Multi-display switching (Cover / Main) via display_id",
-        "Stops scrcpy-server and removes ADB forwards on quit"
+        "Multi-display switching (Cover / Main) via display_id"
       ]
     }
   };

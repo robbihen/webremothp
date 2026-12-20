@@ -6,7 +6,7 @@
   <title>RemotHP — Android Mirroring for macOS</title>
   <meta name="description" content="Native macOS Android mirroring built with Swift and VideoToolbox. Borderless window, 1:1 physical scaling, foldable dual-screen support, and wireless pairing with or without Developer Options." />
   <link rel="icon" type="image/png" href="assets/icon.png" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
 
@@ -78,7 +78,7 @@
             <h2>No title bar. No extra chrome.</h2>
             <p>
               A transparent borderless NSWindow with continuous rounded corners and a native drop shadow.
-              Navigation controls and the top drag handle stay hidden until you hover.
+              Controls stay tucked into a single middle-right tab that expands vertically on click, never covering Android's bottom navigation.
             </p>
             <div class="beat-progress">
               <span class="beat-pill is-active"></span>
@@ -154,7 +154,8 @@
                 <span>&lsaquo;</span>
                 <span>&#9675;</span>
                 <span>&#9633;</span>
-                <span>|</span>
+                <span class="rig-sep"></span>
+                <span>&#9790;</span>
                 <span id="rigScaleBadge">Fit</span>
                 <span>&#8635;</span>
                 <span>&times;</span>
@@ -294,11 +295,11 @@
         </div>
 
         <div class="bento-card bento-span-7 reveal">
-          <div class="bento-kicker">Cleanup</div>
-          <h3>Reconnects on drop, cleans up on exit.</h3>
+          <div class="bento-kicker">Screen-Off Control &amp; Cleanup</div>
+          <h3>Control with phone screen off. Clean teardown on exit.</h3>
           <p>
-            Temporary Wi-Fi drops trigger automatic reconnection. Closing the window or quitting
-            synchronously stops scrcpy-server and removes ADB port forwards.
+            In Pro Mode, turn the physical phone screen off to save battery and keep privacy while still controlling everything on your Mac.
+            Temporary drops auto-reconnect, and quitting synchronously stops scrcpy-server and removes ADB forwards.
           </p>
         </div>
       </div>
@@ -433,6 +434,6 @@
     <img src="assets/architecture-blueprint.png" alt="RemotHP System Architecture Blueprint Zoomed" />
   </div>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
