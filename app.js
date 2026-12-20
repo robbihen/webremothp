@@ -160,8 +160,8 @@
       checks: [
         "No Developer Options or USB cable needed",
         "Automatic IPv4 Bonjour / NSD discovery on local Wi-Fi",
-        "Hardware H.264 MediaProjection streaming (Android 8.0–15)",
-        "Large 6-character Pair Code with live connection status"
+        "Never-sleep standby overlay + 1% ultra-dim OLED mode (Moon button)",
+        "Live Fold / Unfold window resize on Android 8.0–15 without disconnecting"
       ]
     },
     pro: {
@@ -171,9 +171,9 @@
       desc: "Nothing to install on Android. RemotHP pushes scrcpy-server to /data/local/tmp, forwards local TCP ports, and discovers Android 11+ Wireless Debugging via mDNS.",
       checks: [
         "No APK installation on Android",
-        "Turn physical phone screen off while keeping full control on Mac",
-        "Android 11+ Wireless Pairing (adb pair) and USB-to-Wi-Fi switch",
-        "Multi-display switching (Cover / Main) via display_id"
+        "True physical screen-off control (manual or auto-off on connect, like iPhone Mirroring)",
+        "Android 11+ Wireless Pairing (adb pair) and 1-click USB-to-Wi-Fi switch",
+        "Live Fold / Unfold resize & multi-display switching (Cover / Main)"
       ]
     }
   };
