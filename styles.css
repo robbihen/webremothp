@@ -964,38 +964,83 @@ a {
 /* ==================== Installation Guide ==================== */
 .install-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
-  margin-top: 28px;
+  margin-top: 36px;
   text-align: left;
 }
 
 .install-card {
   background: #ffffff;
-  border-radius: var(--radius-md);
-  padding: 26px 28px;
+  border-radius: 22px;
+  padding: 28px;
   border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+  text-align: left;
+}
+
+.install-card-head {
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.install-platform {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 5px;
 }
 
 .install-card h3 {
   font-size: 18px;
   font-weight: 700;
   letter-spacing: -0.02em;
-  margin-bottom: 12px;
   color: var(--ink);
+  margin: 0;
 }
 
 .install-steps {
-  padding-left: 18px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
   display: grid;
-  gap: 9px;
-  font-size: 14px;
+  gap: 13px;
+  font-size: 13.5px;
   color: var(--ink-secondary);
   line-height: 1.55;
+  text-align: left;
+}
+
+.install-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  text-align: left;
+}
+
+.step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--bg-alt);
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+  font-size: 11.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
 }
 
 .install-steps strong {
   color: var(--ink);
+  font-weight: 600;
 }
 
 .install-steps code {
@@ -1006,6 +1051,7 @@ a {
   background: var(--bg-alt);
   border: 1px solid var(--border);
   color: var(--ink);
+  white-space: nowrap;
 }
 
 /* ==================== Created by AISemut.org ==================== */

@@ -6,7 +6,7 @@
   <title>RemotHP — Android Mirroring for macOS</title>
   <meta name="description" content="Native macOS Android mirroring built with Swift and VideoToolbox. Borderless window, 1:1 physical scaling, foldable dual-screen support, and wireless pairing with or without Developer Options." />
   <link rel="icon" type="image/png" href="assets/icon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
 
@@ -31,8 +31,7 @@
   <!-- Hero Section -->
   <section class="hero">
     <div class="container">
-      <p class="hero-eyebrow">macOS 14+ &nbsp;/&nbsp; Swift &amp; VideoToolbox</p>
-      <h1>Android on your Mac.<br />Without the window frame.</h1>
+      <h1>Android on your Mac</h1>
       <p class="hero-sub">
         Mirror and control your Android phone in a borderless floating window with hardware H.264/H.265 decoding,
         real 1:1 physical scale, and wireless pairing over Wi-Fi.
@@ -119,15 +118,6 @@
 
         <div class="stage-3d-viewport">
           <div class="device-3d-rig show-hud" id="deviceRig">
-            <div class="callout-3d callout-left" id="calloutLeft">
-              Option + Drag
-              <small>Move window anywhere</small>
-            </div>
-            <div class="callout-3d callout-right" id="calloutRight">
-              60 FPS H.264
-              <small>AVSampleBufferDisplayLayer</small>
-            </div>
-
             <div class="device-3d-screen">
               <div class="fold-hinge"></div>
 
@@ -351,23 +341,56 @@
 
         <div class="install-grid">
           <div class="install-card">
-            <h3>macOS Installation (DMG, No Apple Dev ID)</h3>
+            <div class="install-card-head">
+              <span class="install-platform">macOS</span>
+              <h3>Install via DMG (No Apple Dev ID)</h3>
+            </div>
             <ol class="install-steps">
-              <li>Download and open <strong>RemotHP-macOS-arm64.dmg</strong>.</li>
-              <li>Open <strong>Terminal</strong> (<code>Cmd + Space</code> &rarr; type <code>Terminal</code> &rarr; Enter).</li>
-              <li>Type <code>sh </code> (with a trailing space), drag <strong>install.sh</strong> from the DMG window into Terminal, and press <strong>Enter</strong>.</li>
-              <li>It copies <strong>RemotHP.app</strong> to <code>/Applications</code>, clears Gatekeeper quarantine (<code>xattr -cr</code>), applies a local ad-hoc signature, and launches the app.</li>
+              <li>
+                <span class="step-num">1</span>
+                <div>Download and open <strong>RemotHP-macOS-arm64.dmg</strong>.</div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>Open <strong>Terminal</strong> (press <code>Cmd + Space</code>, type <code>Terminal</code>, press Enter).</div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>Type <code>sh </code> (with a space), drag <strong>install.sh</strong> from the DMG into Terminal, and press <strong>Enter</strong>.</div>
+              </li>
+              <li>
+                <span class="step-num">4</span>
+                <div>The script installs <strong>RemotHP.app</strong> to <code>/Applications</code>, clears Gatekeeper (<code>xattr -cr</code>), and launches it.</div>
+              </li>
             </ol>
           </div>
 
           <div class="install-card">
-            <h3>Android APK Installation (Easy Mode)</h3>
+            <div class="install-card-head">
+              <span class="install-platform">Android</span>
+              <h3>Install Companion APK (Easy Mode)</h3>
+            </div>
             <ol class="install-steps">
-              <li>Download and install the latest <strong>remothp.apk</strong> directly on your phone (Android 8.0&ndash;15, including Samsung Fold/Flip).</li>
-              <li><strong>Samsung One UI:</strong> Temporarily turn off <strong>Settings &rarr; Security and privacy &rarr; Auto Blocker</strong> while installing.</li>
-              <li><strong>Google Play Protect:</strong> If prompted, tap <strong>More details &rarr; Install anyway</strong>.</li>
-              <li>If <strong>Accessibility &rarr; RemotHP</strong> is greyed out after install, open <strong>Settings &rarr; Apps &rarr; RemotHP &rarr; &vellip; &rarr; Allow restricted settings</strong>.</li>
-              <li><strong>Alternative via USB:</strong> Install cleanly with <code>adb install -r remothp.apk</code></li>
+              <li>
+                <span class="step-num">1</span>
+                <div>Download and open <strong>remothp.apk</strong> on your Android phone (Android 8.0&ndash;15).</div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div><strong>Samsung One UI:</strong> Temporarily disable <strong>Settings &rarr; Security and privacy &rarr; Auto Blocker</strong> while installing.</div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div><strong>Play Protect:</strong> If prompted, tap <strong>More details &rarr; Install anyway</strong>.</div>
+              </li>
+              <li>
+                <span class="step-num">4</span>
+                <div>If <strong>Accessibility &rarr; RemotHP</strong> is greyed out, go to <strong>Settings &rarr; Apps &rarr; RemotHP &rarr; &vellip; &rarr; Allow restricted settings</strong>.</div>
+              </li>
+              <li>
+                <span class="step-num">5</span>
+                <div><strong>Optional via USB:</strong> Install directly with <code>adb install -r remothp.apk</code></div>
+              </li>
             </ol>
           </div>
         </div>
@@ -410,6 +433,6 @@
     <img src="assets/architecture-blueprint.png" alt="RemotHP System Architecture Blueprint Zoomed" />
   </div>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
