@@ -99,12 +99,12 @@
 
         deviceRig.classList.remove("is-unfolded", "show-shot");
         deviceRig.classList.add("show-hud");
-        rigDeviceLabel.textContent = "Pixel 9 Pro • Frameless";
-        rigCardKicker.textContent = "FRAMELESS MACOS WINDOW";
-        rigCardTitle.textContent = "Zero Latency";
+        rigDeviceLabel.textContent = "Pixel 9 Pro";
+        rigCardKicker.textContent = "FRAMELESS WINDOW";
+        rigCardTitle.textContent = "Low Latency";
         rigScaleBadge.textContent = "Fit";
-        if (calloutLeft) calloutLeft.innerHTML = 'Option + Drag<small>Move frameless window</small>';
-        if (calloutRight) calloutRight.innerHTML = '60 FPS • H.264<small>VideoToolbox Hardware</small>';
+        if (calloutLeft) calloutLeft.innerHTML = 'Option + Drag<small>Move window anywhere</small>';
+        if (calloutRight) calloutRight.innerHTML = '60 FPS H.264<small>VideoToolbox Hardware</small>';
       } else if (progress < 0.66) {
         // Beat 2: Unfolds into Galaxy Z Fold Main Display at 1:1 physical scale
         const t = (progress - 0.33) / 0.33;
@@ -154,26 +154,26 @@
   const modeData = {
     easy: {
       image: "assets/screenshot-easy-mode.png",
-      badge: "FOR EVERYDAY USERS",
-      title: "No cable. No Developer Options. Just scan & mirror.",
-      desc: "Install the lightweight RemotHP Android Companion App, connect to the same Wi-Fi or phone Hotspot, and your Mac appears automatically via Bonjour. Enter the 6-character Pair Code and start mirroring immediately.",
+      badge: "No Developer Options",
+      title: "Pair over Wi-Fi with a 6-character code.",
+      desc: "Install remothp.apk on your Android phone, join the same Wi-Fi or phone hotspot, and select your Mac discovered via Bonjour. Enter the code and start mirroring.",
       checks: [
-        "Zero Developer Options or ADB commands required",
-        "Automatic Bonjour / NSD Mac discovery on Wi-Fi & Hotspot",
-        "Hardware H.264 MediaProjection streaming at 60 FPS",
-        "Full touch, swipe, scroll, typing & clipboard via AccessibilityService"
+        "No Developer Options or USB cable needed",
+        "Automatic Bonjour / NSD discovery on local Wi-Fi",
+        "Hardware H.264 MediaProjection streaming",
+        "Touch, scroll, typing, and clipboard via AccessibilityService"
       ]
     },
     pro: {
       image: "assets/screenshot-pro-mode.png",
-      badge: "FOR POWER USERS & DEVELOPERS",
-      title: "Zero-Install ADB. Bundled scrcpy-server v3.1.",
-      desc: "Nothing to install on your Android device. RemotHP pushes the bundled scrcpy-server binary to /data/local/tmp, sets up low-latency TCP tunnels, and auto-discovers Android 11+ Wireless Debugging over mDNS.",
+      badge: "Zero-Install ADB",
+      title: "Bundled scrcpy-server v3.1 over USB or Wi-Fi.",
+      desc: "Nothing to install on Android. RemotHP pushes scrcpy-server to /data/local/tmp, forwards local TCP ports, and discovers Android 11+ Wireless Debugging via mDNS.",
       checks: [
-        "Zero APK installation on Android — works out of the box",
-        "Android 11+ Wireless Pairing (adb pair) & 1-Click USB → Wi-Fi",
-        "Multi-display switching (Fold Cover / Main) via display_id",
-        "Synchronous cleanup of server processes & ADB tunnels on quit"
+        "No APK installation on Android",
+        "Android 11+ Wireless Pairing (adb pair) and USB-to-Wi-Fi switch",
+        "Multi-display switching (Cover / Main) via display_id",
+        "Stops scrcpy-server and removes ADB forwards on quit"
       ]
     }
   };
