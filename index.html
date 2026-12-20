@@ -21,10 +21,10 @@
         <a href="#experience">Overview</a>
         <a href="#foldable">1:1 &amp; Foldables</a>
         <a href="#modes">Connection Modes</a>
-        <a href="#features">Details</a>
+        <a href="#install">Install Guide</a>
         <a href="#architecture">Architecture</a>
       </nav>
-      <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest" target="_blank" rel="noopener noreferrer" class="nav-cta">Download v1.0.1</a>
+      <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest" target="_blank" rel="noopener noreferrer" class="nav-cta">Download Latest</a>
     </div>
   </header>
 
@@ -38,8 +38,8 @@
         real 1:1 physical scale, and wireless pairing over Wi-Fi.
       </p>
       <div class="hero-actions">
-        <a href="https://github.com/AISemut-DigitalProd/remothp/releases/download/v1.0.1/RemotHP-macOS-arm64.zip" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download for macOS</a>
-        <a href="https://github.com/AISemut-DigitalProd/remothp/releases/download/v1.0.1/remothp.apk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Android APK</a>
+        <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/RemotHP-macOS-arm64.zip" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download for macOS</a>
+        <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/remothp.apk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Android APK</a>
       </div>
 
       <div class="hero-stage">
@@ -330,26 +330,45 @@
     </div>
   </section>
 
-  <!-- Download CTA -->
+  <!-- Download & Install Guide -->
   <section class="section" id="download">
     <div class="container">
-      <div class="cta-box reveal">
+      <div class="cta-box reveal" id="install">
         <img src="assets/logo.png" alt="RemotHP Logo" />
         <h2>Download RemotHP</h2>
         <p>
-          Requires macOS 14 or later. Source code, macOS app releases, and the signed Android companion APK live on GitHub.
+          These links always download the latest GitHub release for macOS 14+ (Apple Silicon) and the signed Android companion APK.
         </p>
         <div class="hero-actions" style="margin-bottom: 0;">
-          <a href="https://github.com/AISemut-DigitalProd/remothp/releases/download/v1.0.1/RemotHP-macOS-arm64.zip" target="_blank" rel="noopener noreferrer" class="btn btn-primary">RemotHP-macOS-arm64.zip</a>
-          <a href="https://github.com/AISemut-DigitalProd/remothp/releases/download/v1.0.1/remothp.apk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">remothp.apk (Android)</a>
+          <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/RemotHP-macOS-arm64.zip" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download macOS App (.zip)</a>
+          <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/remothp.apk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Android APK</a>
         </div>
         <p style="margin-top: 16px; font-size: 13px; color: var(--ink-tertiary);">
-          <a href="https://github.com/AISemut-DigitalProd/remothp/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">View v1.0.1 release notes</a>
+          <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Latest release notes</a>
           &nbsp;&middot;&nbsp;
           <a href="https://github.com/AISemut-DigitalProd/remothp" target="_blank" rel="noopener noreferrer" style="color: var(--ink-secondary);">Source code</a>
         </p>
-        <div class="code-snippet">
-          ./scripts/build-app.sh &amp;&amp; open build/RemotHP.app
+
+        <div class="install-grid">
+          <div class="install-card">
+            <h3>macOS Installation</h3>
+            <ol class="install-steps">
+              <li>Download <strong>RemotHP-macOS-arm64.zip</strong> and unzip it.</li>
+              <li>Drag <strong>RemotHP.app</strong> into your <strong>Applications</strong> folder.</li>
+              <li>Open it. If macOS Gatekeeper blocks an unsigned build, right-click the app and choose <strong>Open</strong>, or run: <code>xattr -cr /Applications/RemotHP.app</code></li>
+            </ol>
+          </div>
+
+          <div class="install-card">
+            <h3>Android APK Installation (Easy Mode)</h3>
+            <ol class="install-steps">
+              <li>Download <strong>remothp.apk</strong> directly on your phone (Android 8.0+).</li>
+              <li><strong>Samsung One UI:</strong> Temporarily turn off <strong>Settings &rarr; Security and privacy &rarr; Auto Blocker</strong> while installing.</li>
+              <li><strong>Google Play Protect:</strong> If prompted, tap <strong>More details &rarr; Install anyway</strong>.</li>
+              <li>If <strong>Accessibility &rarr; RemotHP</strong> is greyed out after install, open <strong>Settings &rarr; Apps &rarr; RemotHP &rarr; &vellip; &rarr; Allow restricted settings</strong>.</li>
+              <li><strong>Alternative via USB:</strong> Install cleanly with <code>adb install -r remothp.apk</code></li>
+            </ol>
+          </div>
         </div>
       </div>
     </div>
