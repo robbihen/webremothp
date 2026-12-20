@@ -159,9 +159,9 @@
       desc: "Install remothp.apk on your Android phone, join the same Wi-Fi or phone hotspot, and select your Mac discovered via Bonjour. Enter the code and start mirroring.",
       checks: [
         "No Developer Options or USB cable needed",
-        "Automatic Bonjour / NSD discovery on local Wi-Fi",
-        "Hardware H.264 MediaProjection streaming",
-        "Touch, scroll, typing, and clipboard via AccessibilityService"
+        "Automatic IPv4 Bonjour / NSD discovery on local Wi-Fi",
+        "Hardware H.264 MediaProjection streaming (Android 8.0–15)",
+        "Large 6-character Pair Code with live connection status"
       ]
     },
     pro: {
