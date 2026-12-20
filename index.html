@@ -38,7 +38,7 @@
         real 1:1 physical scale, and wireless pairing over Wi-Fi.
       </p>
       <div class="hero-actions">
-        <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/RemotHP-macOS-arm64.zip" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download for macOS</a>
+        <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/RemotHP-macOS-arm64.dmg" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download for macOS (.dmg)</a>
         <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/remothp.apk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Android APK</a>
       </div>
 
@@ -340,7 +340,7 @@
           These links always download the latest GitHub release for macOS 14+ (Apple Silicon) and the signed Android companion APK.
         </p>
         <div class="hero-actions" style="margin-bottom: 0;">
-          <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/RemotHP-macOS-arm64.zip" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download macOS App (.zip)</a>
+          <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/RemotHP-macOS-arm64.dmg" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download macOS App (.dmg)</a>
           <a href="https://github.com/AISemut-DigitalProd/remothp/releases/latest/download/remothp.apk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Android APK</a>
         </div>
         <p style="margin-top: 16px; font-size: 13px; color: var(--ink-tertiary);">
@@ -351,11 +351,12 @@
 
         <div class="install-grid">
           <div class="install-card">
-            <h3>macOS Installation</h3>
+            <h3>macOS Installation (DMG, No Apple Dev ID)</h3>
             <ol class="install-steps">
-              <li>Download <strong>RemotHP-macOS-arm64.zip</strong> and unzip it.</li>
-              <li>Drag <strong>RemotHP.app</strong> into your <strong>Applications</strong> folder.</li>
-              <li>Open it. If macOS Gatekeeper blocks an unsigned build, right-click the app and choose <strong>Open</strong>, or run: <code>xattr -cr /Applications/RemotHP.app</code></li>
+              <li>Download and open <strong>RemotHP-macOS-arm64.dmg</strong>.</li>
+              <li>Open <strong>Terminal</strong> (<code>Cmd + Space</code> &rarr; type <code>Terminal</code> &rarr; Enter).</li>
+              <li>Type <code>sh </code> (with a trailing space), drag <strong>install.sh</strong> from the DMG window into Terminal, and press <strong>Enter</strong>.</li>
+              <li>It copies <strong>RemotHP.app</strong> to <code>/Applications</code>, clears Gatekeeper quarantine (<code>xattr -cr</code>), applies a local ad-hoc signature, and launches the app.</li>
             </ol>
           </div>
 
